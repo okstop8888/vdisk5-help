@@ -1,0 +1,9 @@
+export default {
+  // 站点级选项
+  title: 'vDisk 帮助中心',
+  description: 'Just playing around.',
+
+  themeConfig: {
+    // 主题级选项
+  }
+}

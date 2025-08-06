@@ -1,0 +1,1 @@
+import{_ as e,c as t,o as a}from"./chunks/framework.Cd-3tpCq.js";const m=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"vdisk5/index.md","filePath":"vdisk5/index.md"}'),n={name:"vdisk5/index.md"};function s(r,d,i,o,c,p){return a(),t("div")}const f=e(n,[["render",s]]);export{m as __pageData,f as default};
