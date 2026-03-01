@@ -1,0 +1,9 @@
+{
+  "插入图片": {
+    "prefix": "img",
+    "body": [
+      "![alt text](image-${1:XX}.png)"
+    ],
+    "description": "插入图片引用 - 输入img后按Tab"
+  }
+}

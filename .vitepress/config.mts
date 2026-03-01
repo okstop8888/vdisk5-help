@@ -23,7 +23,7 @@ export default defineConfig({
     {
       text: 'vDisk5 用户手册',
       items: [
-        { text: '快速部署', link: '/vdisk5/quick-Installation' },
+        { text: '快速部署', link: '/vdisk5/index' },
         {
           text: '维护手册',
           items: [

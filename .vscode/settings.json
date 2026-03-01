@@ -1,0 +1,13 @@
+{
+  // Paste Image 插件配置（粘贴图片时的文件名规则）
+  "pasteImage.path": "${currentFileDir}",
+  "pasteImage.insertPattern": "![alt text](${imageFileName})",
+  // 文件名规则：image-当前文件名-年月日时分秒，例如 image-quick-Installation-2025-03-01-143022.png
+  "pasteImage.defaultName": "image-${currentFileNameWithoutExt}-Y-MM-DD-HH-mm-ss",
+  "pasteImage.namePrefix": "image-",
+  "pasteImage.forceUnixStyleSeparator": false,
+
+  // Markdown Paste Image 插件配置
+  "markdownPaste.path": "${currentFileDir}",
+  "markdownPaste.prefix": "/"
+}

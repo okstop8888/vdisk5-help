@@ -1,0 +1,27 @@
+[
+  {
+    "key": "ctrl+v",
+    "command": "pasteImage.paste",
+    "when": "editorTextFocus && editorLangId == 'markdown' && !inputFocus"
+  },
+  {
+    "key": "ctrl+shift+v",
+    "command": "editor.action.clipboardPasteAction",
+    "when": "editorTextFocus && editorLangId == 'markdown'"
+  },
+  {
+    "key": "alt+v",
+    "command": "pasteImage.paste",
+    "when": "editorTextFocus && editorLangId == 'markdown'"
+  },
+  {
+    "key": "ctrl+alt+p",
+    "command": "pasteImage.paste",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "ctrl+alt+i",
+    "command": "markdownPaste.paste",
+    "when": "editorTextFocus && editorLangId == 'markdown'"
+  }
+]
