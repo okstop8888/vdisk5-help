@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# VitePress build & cache
+.vitepress/dist/
+.vitepress/cache/
+
+# Output
+output-docx/
+output-html-help/
+output-pdf/
+
+# Single-file / MHTML (generated)
+vDisk用户手册.mht
+vDisk用户手册.mhtml
+vDisk用户手册-单文件.html
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
