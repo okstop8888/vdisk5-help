@@ -61,7 +61,7 @@
 
 
 ## 10) 注意事项
-![alt text](image-47.png)
+![alt text](image-i45amg1-update_windows-2026-03-02-08-45-38.png)
 
 > <font style="color:#DF2A3F;">如更新失败，导致无法启动。在启动菜单上，直接按 Ctrl+X键，强制清空更新的内容</font>
 >

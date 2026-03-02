@@ -25,20 +25,62 @@ export default defineConfig({
       items: [
         { text: '快速部署', link: '/vdisk5/index' },
         {
-          text: '维护手册',
+          text: '镜像与部署',
           items: [
             { text: '制作镜像 windows', link: '/vdisk5/create_windows_img' },
             { text: '制作镜像 linux 信创等', link: '/vdisk5/create_linux_img' },
-            { text: '如何更新数据 windows客户端', link: '/vdisk5/update_windows' },
-            { text: '如何更新数据 linux客户端(包含信创客户端)', link: '/vdisk5/update_linux' },
-            { text: '如何制作启动U盘', link: '/vdisk5/zhizuoqidongUpan' },
             { text: '如何异构部署系统', link: '/vdisk5/yigoubushuxitong' },
+            { text: '如何制作启动U盘', link: '/vdisk5/zhizuoqidongUpan' },
+          ]
+        },
+        {
+          text: '桌面管理',
+          items: [
             { text: '增加/删除(挂载)桌面', link: '/vdisk5/zengjiashanchuguazaizhuomian' },
+            { text: '如何使用桌面市场部署桌面', link: '/vdisk5/zhuomianshichangbushu' },
             { text: '如何修改访问模式', link: '/vdisk5/ruhexiugaifangwenmoshi' },
+            { text: '如何设置侧边栏信息区', link: '/vdisk5/cebianlanxinxi' },
+            { text: '如何批量设置桌面壁纸', link: '/vdisk5/piliangzhuomianbizhi' },
             { text: '如何使用开机选单', link: '/vdisk5/shiyongkaijixuandan' },
             { text: '如何隐藏指定系统', link: '/vdisk5/yincangzhidingxitong' },
-            { text: '如何清空数据', link: '/vdisk5/ruheqingkongshuju' },
             { text: '如何优化桌面推送效率', link: '/vdisk5/ruheyouhuazhuomiantuisongxiaolv' },
+          ]
+        },
+        {
+          text: '客户端与数据',
+          items: [
+            { text: '如何更新数据 windows客户端', link: '/vdisk5/update_windows' },
+            { text: '如何更新数据 linux客户端(包含信创客户端)', link: '/vdisk5/update_linux' },
+            { text: '如何识别本地缓存下载情况', link: '/vdisk5/bencunhuangxiazai' },
+            { text: '如何清空数据', link: '/vdisk5/ruheqingkongshuju' },
+          ]
+        },
+        {
+          text: '终端与网络',
+          items: [
+            { text: '如何设置终端密码，终端密码有什么用', link: '/vdisk5/zhongduanmima' },
+            { text: '如何使用网络管控，进行网络访问限制', link: '/vdisk5/wangluoguankong' },
+            { text: '如何查看与导出计算机的硬件配置', link: '/vdisk5/yingjianpeizhidaochu' },
+          ]
+        },
+        {
+          text: '监控与统计',
+          items: [
+            { text: '如何查看分组使用统计', link: '/vdisk5/fenzushiyongtongji' },
+            { text: '如何查看分组内，SSD硬盘健康状态', link: '/vdisk5/fenzuneiSSDjiankang' },
+          ]
+        },
+        {
+          text: '计划任务',
+          items: [
+            { text: '如何使用计划任务，定时管理云桌面的计算机', link: '/vdisk5/jihuaguanliyunzhuomian' },
+          ]
+        },
+        {
+          text: '微信公众号',
+          items: [
+            { text: '如何绑定小程序来管理云桌面', link: '/vdisk5/xiaochengxuguanliyunzhuomian' },
+            { text: '如何利用第三方工具发送微信公众号通知', link: '/vdisk5/weixingongzhonghaotongzhi' },
           ]
         },
       ]

@@ -454,8 +454,6 @@ title: 快速部署
 # 快速部署完毕
 **<font style="color:#DF2A3F;"> 到这里，快速部署完毕 </font>**
 
-**<font style="color:#DF2A3F;"></font>**
 
-**<font style="color:#DF2A3F;">由于硬件差异，win10启动过程中，可能会重启，由于默认是还原模式，可能导致无限重启。使用以下方法解决</font>**
 
 
