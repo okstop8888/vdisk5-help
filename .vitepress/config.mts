@@ -53,6 +53,7 @@ export default defineConfig({
             { text: '如何更新数据 linux客户端(包含信创客户端)', link: '/vdisk5/update_linux' },
             { text: '如何识别本地缓存下载情况', link: '/vdisk5/bencunhuangxiazai' },
             { text: '如何清空数据', link: '/vdisk5/ruheqingkongshuju' },
+            { text: '如何重传单个系统', link: '/vdisk5/chongchuandangexitong' },
           ]
         },
         {
