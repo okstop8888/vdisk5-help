@@ -23,7 +23,8 @@ title: 新增门禁设备
 >
 > 目前仅对接支持的门禁，详情请与我们联系购买
 >
-
+# 使用效果
+![alt text](image-i19pmg1-xinzengmenjinshebei-2026-03-02-22-19-56.png)
 
 
 
