@@ -61,6 +61,8 @@ export default defineConfig({
             { text: '如何设置终端密码，终端密码有什么用', link: '/vdisk5/zhongduanmima' },
             { text: '如何使用网络管控，进行网络访问限制', link: '/vdisk5/wangluoguankong' },
             { text: '如何查看与导出计算机的硬件配置', link: '/vdisk5/yingjianpeizhidaochu' },
+            { text: '如何使用上机认证进行上机实名记录', link: '/vdisk5/shangjirenzhengshiming' },
+            { text: '如何使用屏幕OCR进行桌面内容审计', link: '/vdisk5/OCRzhuomianshenji' },
           ]
         },
         {
