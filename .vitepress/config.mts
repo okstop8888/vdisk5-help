@@ -79,6 +79,29 @@ export default defineConfig({
           ]
         },
         {
+          text: '课表管理',
+          items: [
+            { text: '课表功能说明', link: '/vdisk5/kebiaogongnengshuoming' },
+            { text: '导入课表', link: '/vdisk5/daorukebiao' },
+            { text: '手动排课', link: '/vdisk5/shoudongpaike' },
+          ]
+        },
+        {
+          text: '智能运维',
+          items: [
+            { text: '课表联动', link: '/vdisk5/kebiaoliandong' },
+            { text: '自动运维大屏', link: '/vdisk5/zidongyunweidaping' },
+          ]
+        },
+        {
+          text: '物联网管理',
+          items: [
+            { text: '快速管理区域', link: '/vdisk5/kuaishuguanliquyu' },
+            { text: '增加监控设备', link: '/vdisk5/zengjiajiankongshebei' },
+            { text: '新增门禁设备', link: '/vdisk5/xinzengmenjinshebei' },
+          ]
+        },
+        {
           text: '微信公众号',
           items: [
             { text: '如何绑定小程序来管理云桌面', link: '/vdisk5/xiaochengxuguanliyunzhuomian' },
