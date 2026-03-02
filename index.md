@@ -21,13 +21,12 @@ features:
   - title: vDisk 用户手册
     details: 安装，部署，日常维护和FAQ
     link: /vdisk5/index
-  - title: 集控平台&移动端
-    details: 小程序移动端由集控平台提供，如要部署小程序 ，必须部署集控平台。集控平台20开发中
+  - title: cc-class 电子教室
+    details: 电子教室软件
     link: /marketing/index
-  - title: 技术资料收集
-    details: 桌面管理的特殊性，大部份需要解决的问题，并非由软件自身因素引起，所以开一栏技术存档。这里收集了一些常用软件的故障和解决方法
+  - title: cc-LIMS 实验室管理软件
+    details: 电子教室软件
     link: /marketing/index
-  - title: 自营三方软件产品支持
-    details: 自营的第三方软件产品，享受与vDisk同等售后与支持服务，支持周期与vDisk一致
-    link: /marketing/index         
+       
+       
 ---
