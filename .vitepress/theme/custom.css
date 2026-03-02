@@ -1,0 +1,65 @@
+/* 加宽文档内容区（默认约 688px，改为约 1000px） */
+:root {
+  --vp-layout-max-width: 1720px;
+}
+
+/* 有侧边栏 + 有右侧目录时的主内容区（原 688px） */
+.VPDoc.has-aside .content-container {
+  max-width: 1000px !important;
+}
+
+/* 无侧边栏时的容器与内容 */
+.VPDoc:not(.has-sidebar) .container {
+  max-width: 1200px !important;
+}
+
+.VPDoc:not(.has-sidebar) .content {
+  max-width: 960px !important;
+}
+
+/* 左侧导航：主目录（一级项）全部加粗、更明显 */
+.VPSidebar .VPSidebarItem.level-1 > .item .text {
+  font-weight: 700 !important;
+  font-size: 15px !important;
+  color: var(--vp-c-text-1) !important;
+}
+.VPSidebar .VPSidebarItem.level-1.has-active > .item .text {
+  color: var(--vp-c-brand-1) !important;
+}
+
+/* 左侧目录、右侧章节导航的滚动条更低调 */
+.VPSidebar nav,
+.VPDoc .aside-container {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.2) transparent;
+}
+.VPSidebar nav::-webkit-scrollbar,
+.VPDoc .aside-container::-webkit-scrollbar {
+  width: 6px;
+}
+.VPSidebar nav::-webkit-scrollbar-track,
+.VPDoc .aside-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.VPSidebar nav::-webkit-scrollbar-thumb,
+.VPDoc .aside-container::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.18);
+  border-radius: 3px;
+}
+.VPSidebar nav::-webkit-scrollbar-thumb:hover,
+.VPDoc .aside-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.28);
+}
+/* 深色模式下调亮一点、仍保持低调 */
+.dark .VPSidebar nav,
+.dark .VPDoc .aside-container {
+  scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
+}
+.dark .VPSidebar nav::-webkit-scrollbar-thumb,
+.dark .VPDoc .aside-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+}
+.dark .VPSidebar nav::-webkit-scrollbar-thumb:hover,
+.dark .VPDoc .aside-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
