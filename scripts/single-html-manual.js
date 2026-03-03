@@ -161,7 +161,7 @@ const fullHtml = `<!DOCTYPE html>
     .main-content img { max-width: 100%; }
     .sidebar-fixed { position: fixed; left: 0; top: 0; bottom: 0; width: 260px; background: #e2e8f0; border-right: 3px solid #94a3b8; overflow-y: auto; z-index: 10; }
     .main-with-fixed { margin-left: 260px; min-height: 100vh; background: #fff; border-left: 3px solid #94a3b8; }
-    .float-original { position: fixed; right: 20px; bottom: 20px; z-index: 20; }
+    .float-original { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 20; }
     .float-original a { display: inline-block; padding: 10px 16px; background: #0ea5e9; color: #fff; text-decoration: none; font-size: 14px; border-radius: 8px; box-shadow: 0 2px 12px rgba(14,165,233,.4); }
     .float-original a:hover { background: #0284c7; }
     ${inlineCss}
