@@ -1,10 +1,17 @@
 {
   "devDependencies": {
-    "vitepress": "^1.6.4"
+    "cheerio": "^1.2.0",
+    "cross-env": "^7.0.3",
+    "vitepress": "^1.6.4",
+    "vitepress-export-pdf": "^1.0.0"
   },
   "scripts": {
     "docs:dev": "vitepress dev",
     "docs:build": "vitepress build",
+    "docs:build-html-help": "cross-env VITEPRESS_BASE=./ npm run docs:build && node scripts/copy-html-help.js",
+    "docs:single-html": "node scripts/single-html-manual.js",
+    "docs:build-then-single": "npm run docs:build-html-help && npm run docs:single-html",
+    "docs:pdf": "npm run docs:build && npx press-export-pdf export .",
     "docs:preview": "vitepress preview"
   }
 }

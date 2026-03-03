@@ -9,6 +9,7 @@ const { load } = require('cheerio')
 const root = path.join(__dirname, '..')
 const helpDir = path.join(root, 'output-html-help')
 const outFile = path.join(root, 'vDisk用户手册.mht')
+const outFileHtml = path.join(root, 'vDisk用户手册.html')
 
 const PAGE_ORDER = [
   'vdisk5/index.html',
@@ -141,35 +142,40 @@ const fullHtml = `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>vDisk 用户手册</title>
   <style>
-    * { box-sizing: border-box; }
-    body { font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif; margin: 0; line-height: 1.6; color: #213547; }
-    .layout { overflow: hidden; }
-    .sidebar { float: left; width: 280px; background: #f8f9fa; border-right: 1px solid #e2e6ea; min-height: 100vh; }
-    .sidebar-nav { padding: 16px 12px 24px; }
-    .sidebar-title { font-size: 15px; font-weight: bold; margin: 0 0 12px; padding: 0 8px; color: #213547; }
+    body { font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif; margin: 0; line-height: 1.65; color: #1e293b; background: #f1f5f9; }
+    .layout-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    .layout-table td { vertical-align: top; }
+    .td-sidebar { width: 260px; background: #e2e8f0; border-right: 3px solid #94a3b8; padding: 0; }
+    .td-main { background: #fff; border-left: 3px solid #94a3b8; padding: 0; }
+    .sidebar-nav { padding: 20px 0 32px; }
+    .sidebar-title { font-size: 14px; font-weight: bold; margin: 0 0 16px; padding: 0 20px; color: #0f172a; }
     .sidebar-list { list-style: none; margin: 0; padding: 0; }
     .sidebar-list li { margin: 0; }
-    .sidebar-list a { display: block; padding: 6px 12px; color: #476582; text-decoration: none; font-size: 14px; }
-    .sidebar-list a:hover { color: #0969da; background: #e8eaed; }
-    .sidebar-list a.active { color: #0969da; font-weight: bold; }
-    .main-wrap { margin-left: 280px; padding: 0; }
-    .main-content { max-width: 900px; margin: 0 auto; padding: 24px 32px 48px; }
-    .main-content h1:first-child { margin-top: 0; }
-    .manual-section { margin-bottom: 48px; padding-bottom: 24px; border-bottom: 1px solid #eee; }
+    .sidebar-list a { display: block; padding: 8px 20px; color: #475569; text-decoration: none; font-size: 13px; }
+    .sidebar-list a:hover { color: #0ea5e9; background: #f0f9ff; }
+    .sidebar-list a.active { color: #0ea5e9; font-weight: bold; background: #f0f9ff; }
+    .main-content { max-width: 880px; margin: 0 auto; padding: 32px 48px 64px; }
+    .main-content h1:first-child { margin-top: 0; font-size: 28px; color: #0f172a; }
+    .manual-section { margin-bottom: 56px; padding-bottom: 28px; border-bottom: 1px solid #f1f5f9; }
     .manual-section:last-child { border-bottom: none; }
+    .main-content img { max-width: 100%; }
+    .sidebar-fixed { position: fixed; left: 0; top: 0; bottom: 0; width: 260px; background: #e2e8f0; border-right: 3px solid #94a3b8; overflow-y: auto; z-index: 10; }
+    .main-with-fixed { margin-left: 260px; min-height: 100vh; background: #fff; border-left: 3px solid #94a3b8; }
+    .float-original { position: fixed; right: 20px; bottom: 20px; z-index: 20; }
+    .float-original a { display: inline-block; padding: 10px 16px; background: #0ea5e9; color: #fff; text-decoration: none; font-size: 14px; border-radius: 8px; box-shadow: 0 2px 12px rgba(14,165,233,.4); }
+    .float-original a:hover { background: #0284c7; }
     ${inlineCss}
   </style>
 </head>
 <body>
-  <div class="layout">
-    <div class="sidebar">${tocHtml}</div>
-    <div class="main-wrap">
-      <main class="main-content">
-        <h1>vDisk 用户手册</h1>
-        ${sections.join('\n')}
-      </main>
-    </div>
+  <aside class="sidebar-fixed">${tocHtml}</aside>
+  <div class="main-with-fixed">
+    <main class="main-content">
+      <h1>vDisk 用户手册</h1>
+      ${sections.join('\n')}
+    </main>
   </div>
+  <div class="float-original"><a href="https://help.newvhd.com/vdisk5/" target="_blank" rel="noopener">查看原文</a></div>
   <script>
     (function(){
       var links = document.querySelectorAll('#toc a');
@@ -178,9 +184,10 @@ const fullHtml = `<!DOCTYPE html>
         var current = null;
         for (var i = 0; i < links.length; i++) {
           var href = links[i].getAttribute('href');
-          if (!href || href.indexOf('#') !== 0) continue;
-          var s = document.getElementById(href.slice(1));
-          if (s && s.offsetTop <= top) current = links[i];
+          if (href && href.indexOf('#') === 0) {
+            var s = document.getElementById(href.slice(1));
+            if (s && s.offsetTop <= top) current = links[i];
+          }
         }
         for (var j = 0; j < links.length; j++) {
           if (links[j].classList) links[j].classList.toggle('active', links[j] === current);
@@ -235,6 +242,17 @@ parts.push(CRLF + '--' + BOUNDARY + '--' + CRLF)
 
 const mhtmlContent = mimeHeaders.join(CRLF) + parts.join('')
 fs.writeFileSync(outFile, mhtmlContent, 'utf8')
-console.log('已生成 MHTML 单文件: vDisk用户手册.mht')
-console.log('用 Edge / 浏览器直接打开该 .mht 文件即可，整本完整、格式保留。')
-console.log('（若需 .mhtml 扩展名，可将文件重命名为 vDisk用户手册.mhtml）')
+console.log('已生成 MHTML: vDisk用户手册.mht')
+
+// 同时生成「单文件 .html」：图片内联为 base64，用浏览器直接打开，布局兼容性更好
+let htmlWithInlineImages = fullHtml
+for (let i = 0; i < mimeParts.length; i++) {
+  const p = mimeParts[i]
+  const dataUri = 'data:' + p.contentType + ';base64,' + p.base64
+  htmlWithInlineImages = htmlWithInlineImages.split('src="' + p.contentLocation + '"').join('src="' + dataUri + '"')
+}
+fs.writeFileSync(outFileHtml, htmlWithInlineImages, 'utf8')
+console.log('已生成 单文件 HTML: vDisk用户手册.html（用 Chrome/Edge 直接打开，左右两栏显示）')
+
+console.log('')
+console.log('若 MHTML 布局异常，请改用: 双击 vDisk用户手册.html 用浏览器打开。')

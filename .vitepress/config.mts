@@ -11,6 +11,7 @@ import { defineConfig } from 'vitepress'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  base: process.env.VITEPRESS_BASE || '/',
   title: "vDisk 用户手册",
   description: "vDisk 云桌面管理平台的用户手册",
   themeConfig: {
