@@ -74,7 +74,7 @@
 ## 8) 网络启动（在第七步，开始下载，有速度后，直接重启计算机）
 
 
-![alt text](image-i17pmg0-quick-Installation-2026-03-01-21-17-08.png)
+![alt text](image-i22amg3-create_windows_img-2026-03-04-11-22-15.png)
 
 > 1，网络启动时，会一边缓存一边启动，下载完成后，会自动转化成本地启动
 >
