@@ -32,6 +32,7 @@ export default defineConfig({
             { text: '制作镜像 linux 信创等', link: '/vdisk5/create_linux_img' },
             { text: '如何异构部署系统', link: '/vdisk5/yigoubushuxitong' },
             { text: '如何制作启动U盘', link: '/vdisk5/zhizuoqidongUpan' },
+            { text: '网络启动时，如何直接更新镜像', link: '/vdisk5/wangluoqidonggengxinjingxiang' },
           ]
         },
         {
@@ -55,6 +56,7 @@ export default defineConfig({
             { text: '如何识别本地缓存下载情况', link: '/vdisk5/bencunhuangxiazai' },
             { text: '如何清空数据', link: '/vdisk5/ruheqingkongshuju' },
             { text: '如何重传单个系统', link: '/vdisk5/chongchuandangexitong' },
+            { text: 'SSD硬盘这么贵，硬盘空间不够怎么办', link: '/vdisk5/kongjianbugou' },
           ]
         },
         {
