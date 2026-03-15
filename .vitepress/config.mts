@@ -25,6 +25,7 @@ export default defineConfig({
       text: 'vDisk5 用户手册',
       items: [
         { text: '快速部署', link: '/vdisk5/index' },
+        { text: '个人网盘', link: '/vdisk5/gerenwangpan' },
         {
           text: '镜像与部署',
           items: [
