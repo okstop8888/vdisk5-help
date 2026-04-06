@@ -132,13 +132,6 @@ npm run docs:dev
 
 ---
 
-## 在 GitHub 上展示建议
-
-- 本 README 已概括**产品与文档价值**；可将 **在线文档地址** 写在仓库 **Website** 字段与本文「在线文档」一节。  
-- 若使用 **GitHub Pages**：将 `docs:build` 产物（或 CI 中配置的输出目录）发布到 `gh-pages` 分支或 Actions 的 Pages 产物即可（具体 `base` 若挂在 `https://user.github.io/repo/` 需在构建时设置 `VITEPRESS_BASE=/repo/`）。
-
----
-
 ## 许可与声明
 
 手册正文与配图著作权归 **澄成软件**（及相关权利人）所有。若本仓库未附带 `LICENSE` 文件，则默认**不授予**对文档内容的商业再分发许可；欢迎通过 Issue 或官方渠道反馈文档错误与改进建议。
