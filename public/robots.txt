@@ -1,0 +1,5 @@
+# 允许搜索引擎抓取整站。部署到正式域名后，建议在下方增加 Sitemap 行（与 VITE_SITE_URL 一致），例如：
+# Sitemap: https://你的域名/sitemap.xml
+
+User-agent: *
+Allow: /

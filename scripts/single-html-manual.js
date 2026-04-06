@@ -74,6 +74,18 @@ if (fs.existsSync(vpIconsPath)) {
 const mimeParts = []
 let partIndex = 0
 
+/** 与 .vitepress/config.mts 中 titleTemplate 后缀一致，用于从整页 <title> 取出章节短标题 */
+const TITLE_SUFFIX_DASH = /\s-\s+vDisk 云桌面用户手册\s*$/
+
+function stripDocTitleFromFullHtmlTitle(raw) {
+  let t = (raw || '').trim()
+  if (!t) return ''
+  const pipeIdx = t.lastIndexOf(' | ')
+  if (pipeIdx !== -1) t = t.slice(0, pipeIdx).trim()
+  t = t.replace(TITLE_SUFFIX_DASH, '').trim()
+  return t
+}
+
 function getMimeType(filePath) {
   const ext = path.extname(filePath).toLowerCase()
   if (ext === '.png') return 'image/png'
@@ -123,7 +135,7 @@ for (let i = 0; i < PAGE_ORDER.length; i++) {
   const $doc = $('.vp-doc').first()
   if (!$doc.length) continue
   let content = $doc.html() || ''
-  let title = ($('title').text() || '').split('|')[0].trim()
+  let title = stripDocTitleFromFullHtmlTitle($('title').text())
   if (!title) {
     const titleMatch = content.match(/<h1[^>]*>([^<]+)</)
     title = titleMatch ? titleMatch[1].replace(/​/g, '').trim() : rel.replace(/\.html$/, '').replace(/^vdisk5\//, '')
